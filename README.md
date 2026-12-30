@@ -1,5 +1,5 @@
 # Visual Output (Visual Roadmap Tracker)
 
-<img width="1917" height="1078" alt="Screenshot 2026-12-30 184712" src="https://github.com/user-attachments/assets/07a2ac7f-6d1f-4cca-9202-d70298ca62dd" />
+<img width="1917" height="1078" alt="Untitled Design (3)" src="https://github.com/user-attachments/assets/a8728c93-7638-4d09-904d-baec9c6f346f" />
 
-<img width="1917" height="1078" alt="Screenshot 2026-12-30 184732" src="https://github.com/user-attachments/assets/d5339dc1-d85e-4304-9f34-a59dd58355cb" />
+<img width="1917" height="1078" alt="Untitled Design (4)" src="https://github.com/user-attachments/assets/f4c611e3-1a93-4d20-a98c-0f8a7abaff5c" />
